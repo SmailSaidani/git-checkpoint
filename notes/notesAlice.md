@@ -1,0 +1,3 @@
+#Alice Notes
+this is a file where alice leaves her notes about the project 
+not to be touched by other developers 
