@@ -5,4 +5,5 @@ made commits on each, merged note-alice into main, and fixed the merge conflict 
 In order to practice fetch and pull i updated the README.md file on the platform and then i fetched and pulled the updated version of the main after confirming that 
 we are behind by a commit
 <img width="1382" height="835" alt="Screenshot 2026-12-29 185538" src="https://github.com/user-attachments/assets/3d25ea62-402f-4440-a435-540e9d5d632f" />
-
+Tested the pre-commit hook by commiting a file (testNotes.md) with an empty title
+<img width="1755" height="837" alt="Screenshot 2026-12-29 190354" src="https://github.com/user-attachments/assets/d2567cbf-40ce-4d88-877f-ab8a54f9a017" />
